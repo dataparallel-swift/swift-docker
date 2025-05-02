@@ -1,7 +1,8 @@
 # swift-docker
 
 <img src="https://swift.org/assets/images/swift.svg" alt="Swift logo" height="70" >
-<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/logo-and-brand/01-nvidia-logo-horiz-500x200-2c50-d.png" alt="NVIDIA logo" height="70">
+
+<img src="https://www.nvidia.com/content/dam/en-zz/Solutions/about-nvidia/logo-and-brand/01-nvidia-logo-horiz-500x200-2c50-d.png" alt="NVIDIA logo">
 
 ## Introduction
 
