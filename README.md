@@ -1,10 +1,17 @@
 # swift-docker
 
+<table>
+  <tr valign="middle">
+    <td><img src="./images/swift.svg" alt="Swift logo"   height=60 style="padding: 0px 0px 0px 15px"></td>
+    <td><img src="./images/nvidia.jpg" alt="NVIDIA logo" height=70 style="padding: 0px 0px 0px 15px"></td>
+  </tr>
+</table>
+
 ## Introduction
 
 This repository contains Docker images for compiling and running
-[Swift](https://swift.org) applications, built on top of the NVIDIA container
-runtime.
+[Swift](https://swift.org) applications, built on top of the
+[NVIDIA container runtime](https://developer.nvidia.com/container-runtime).
 
 ## Usage
 
