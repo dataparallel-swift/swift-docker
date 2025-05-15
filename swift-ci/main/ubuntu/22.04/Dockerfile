@@ -1,8 +1,5 @@
 FROM ubuntu:22.04
 
-RUN groupadd -g 998 build-user && \
-    useradd -m -r -u 998 -g build-user build-user
-
 ENV DEBIAN_FRONTEND="noninteractive"
 
 RUN apt-get -y update && apt-get -y install \
@@ -91,6 +88,3 @@ RUN set -e; \
 
 ENV PATH="${SWIFT_PREFIX}/usr/bin:${PATH}"
 
-USER build-user
-
-WORKDIR /home/build-user
