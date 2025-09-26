@@ -59,5 +59,8 @@ chmod -R o+r /usr/lib/swift
 rm -f swift+ptx.tar.gz
 EOF
 
+ENV BENCHMARK_DISABLE_JEMALLOC=true
+
+# Print Installed Swift Version
 RUN swift --version
 
