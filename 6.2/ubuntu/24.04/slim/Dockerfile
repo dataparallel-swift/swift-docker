@@ -9,7 +9,8 @@ RUN <<EOF
   apt-get -q install -y \
     libcurl4 \
     libxml2 \
-    tzdata
+    tzdata \
+    libcupti12
   rm -r /var/lib/apt/lists/*
 EOF
 
