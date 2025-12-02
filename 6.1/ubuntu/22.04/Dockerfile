@@ -1,4 +1,5 @@
 FROM nvcr.io/nvidia/12.6.11-devel:12.6.11-devel-aarch64-ubuntu22.04
+LABEL org.opencontainers.image.source https://github.com/dataparallel-swift/swift
 
 # Install utilities needed for execution
 ARG DEBIAN_FRONTEND=noninteractive

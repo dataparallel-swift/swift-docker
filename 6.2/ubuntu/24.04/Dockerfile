@@ -1,4 +1,5 @@
 FROM nvcr.io/nvidia/cuda:12.6.3-devel-ubuntu24.04
+LABEL org.opencontainers.image.source https://github.com/dataparallel-swift/swift
 
 # Install utilities needed for execution
 ARG DEBIAN_FRONTEND=noninteractive

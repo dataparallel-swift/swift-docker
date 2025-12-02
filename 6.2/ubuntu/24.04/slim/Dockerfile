@@ -1,4 +1,5 @@
 FROM nvcr.io/nvidia/cuda:12.6.3-runtime-ubuntu24.04
+LABEL org.opencontainers.image.source https://github.com/dataparallel-swift/swift
 
 ARG DEBIAN_FRONTEND=noninteractive
 ARG DEBCONF_NONINTERACTIVE_SEEN=true
